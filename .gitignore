@@ -1,0 +1,17 @@
+bin/
+.token
+.env
+
+apim-policies/backup/
+apim-policies/packages/
+apim-policies/bin/
+apim-policies/src/obj/
+
+# Ignore user-specific and temporary files
+*.user
+*.suo
+*.cache
+*.log
+
+# Ignore Visual Studio folder
+.vs/
